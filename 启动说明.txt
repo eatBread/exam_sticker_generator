@@ -1,0 +1,30 @@
+考场信息更新工具 - 快速启动指南
+=====================================
+
+1. 创建虚拟环境（如果还没有）
+   python3 -m venv venv
+
+2. 激活虚拟环境
+   source venv/bin/activate
+
+3. 安装依赖
+   pip install -r requirements.txt
+
+4. 启动服务器
+   python app.py
+
+5. 打开浏览器
+   访问: http://localhost:5000
+
+6. 使用步骤
+   - 上传Excel文件（包含考号、姓名、班级、考场号、座位号）
+   - 上传Word模板文件（包含表格，表格中有考号列）
+   - 点击"生成Word文档"按钮
+   - 自动下载生成的Word文档
+
+注意事项：
+- Excel文件格式：.xls 或 .xlsx
+- Word模板格式：.docx
+- 确保Excel包含必要的列
+- Word模板中的表格需要有考号列用于匹配
+
